@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fbip-website.github.io/fbipool.com/sitemap.xml
